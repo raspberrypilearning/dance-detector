@@ -1,0 +1,20 @@
+1
+00:00:02,800 --> 00:00:05,397
+createai.microbit.org adresine gidin
+
+2
+00:00:05,560 --> 00:00:07,425
+ve 'Başla'ya tıklayın
+
+3
+00:00:07,425 --> 00:00:08,559
+Yeni bir oturum başlatın
+
+4
+00:00:08,559 --> 00:00:11,172
+ve micro:bit'inizi kurmak için talimatları izleyin
+
+5
+00:00:11,172 --> 00:00:12,124
+[müzik sona eriyor...]
+
