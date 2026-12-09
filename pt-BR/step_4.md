@@ -6,27 +6,28 @@
   </div>
 </html>
 
---- task ---
+\--- task ---
 
 Clique no botão azul **Treinar modelo**.
 
 ![Botão 'Treinar Modelo'.](images/train-model-button.png)
 
---- /task ---
+\--- /task ---
 
 ### Pré-visualizar e testar
 
 Veja se sua modelo consegue reconhecer seus movimentos de dança!
 
---- task ---
+\--- task ---
 
 Execute uma de suas ações e veja o que seu modelo prevê (**estima**) que a ação é.
 
 Você verá pontuações de confiança (**certeza**) para suas ações.
 
---- /task ---
+\--- /task ---
 
 <video width="640" height="360" controls>
   <source src="images/discotest.mp4" type="video/mp4" alt="A screen recording showing the estimated action during testing with an overlay of a boy performing the dance move">
+  
 Your browser does not support the video tag.
 </video>

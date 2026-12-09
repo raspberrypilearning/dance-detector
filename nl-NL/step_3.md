@@ -8,7 +8,9 @@
 
 ### Een actie toevoegen
 
---- task ---
+\--- task ---
+
+Klik op de blauwe knop **+Add action**.
 
 Geef de **eerste** actie een naam.
 
@@ -16,23 +18,23 @@ In ons voorbeeld gebruiken we de naam `Disco`.
 
 ![Screenshot met de naam van een actie](images/action.png)
 
---- /task ---
+\--- /task ---
 
 ### Voeg data voorbeelden toe
 
 Het is belangrijk dat je de micro:bit altijd op dezelfde manier vasthoudt.
 
---- task ---
+\--- task ---
 
 Houd je micro:bit en batterijpakket samen in je hand.
 
 **Onthoud** hoe je het vasthoudt. Zorg ervoor dat je het later in dit project precies op dezelfde manier vasthoudt.
 
---- /task ---
+\--- /task ---
 
 Elke actie kan 1 seconde duren.
 
---- task ---
+\--- task ---
 
 Druk op knop B, wacht op het aftellen, en voer dan je eerste 1-seconde actie uit.
 
@@ -40,32 +42,33 @@ Dit voorbeeld toont een 'Disco' actie, maar je kunt ook zelf een beweging bedenk
 
 <video width="360" height="640" controls>
   <source src="images/disco.mp4" type="video/mp4" alt="A video of young person recording samples of a dance move">
+  
 Je browser ondersteunt de video tag niet.
 </video>
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Voeg meer voorbeelden van je eerste actie toe, totdat je tenminste **10 voorbeelden** hebt.
 
 ![Screenshot met 10 voorbeelden van een actie](images/disco10.png)
 
---- /task ---
+\--- /task ---
 
 ### Voeg een tweede actie toe
 
---- task ---
+\--- task ---
 
-Klik op de blauwe knop **+ Add action**.
+Klik op de blauwe knop **+Add action**.
 
 Geef de **tweede** actie een naam.
 
 In ons voorbeeld gebruiken we de naam `Floss`.
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Voeg meer voorbeelden van je tweede actie toe, totdat je ten minste **10 voorbeelden** hebt.
 
@@ -73,7 +76,8 @@ Dit voorbeeld toont een 'Floss' actie, maar je kunt ook zelf een beweging bedenk
 
 <video width="360" height="640" controls>
   <source src="images/floss.mp4" type="video/mp4" alt="A video of young person recording samples of a dance move">
+  
 Je browser ondersteunt de video tag niet.
 </video>
 
---- /task ---
+\--- /task ---

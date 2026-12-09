@@ -1,4 +1,3 @@
----
 title: Detetor de dança
 hero_image: images/banner.png
 description: Treina um computador para ajudar-te a aperfeiçoar um passo de dança!
@@ -7,13 +6,15 @@ listed: true
 copyedit: true
 last_tested: "2024-07-02"
 steps:
-  - title: O que vais fazer
-  - title: Cria o teu projeto
+  - 
+    title: O que vais fazer
+  - 
+    title: Cria o teu projeto
     completion:
       - engaged
-  - title: Adiciona amostras
-  - title: Treina o modelo
-    completion:
-      - internal
+  - 
+    title: Adiciona amostras
+  - 
+    title: Treina o modelo
     completion:
       - external
