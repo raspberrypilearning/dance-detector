@@ -10,31 +10,30 @@
 
 Vais usar uma plataforma de machine learning online.
 
---- task ---
+\--- task ---
 
 Abre [https://createai.microbit.org](https://createai.microbit.org/){:target="_blank"}.
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Clica em **Começar**
 
---- /task ---
+\--- /task ---
 
 Vais usar o teu micro:bit para detetar movimento e enviar data para a plataforma de machine learning online.
 
---- task ---
+\--- task ---
 
 Clica em **Nova sessão** e segue as instruções para conectar o teu micro:bit.
 
---- /task ---
+\--- /task ---
 
---- collapse ---
----
-title: Não tenho um pacote de bateria
----
+## --- collapse ---
+
+## title: Não tenho um pacote de bateria
 
 Podes manter o teu micro:bit conectado via USB, mas o cabo precisa de ser longo o suficiente para permitir que te movas livremente com ele.
 
---- /collapse ---
+\--- /collapse ---

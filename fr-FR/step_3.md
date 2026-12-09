@@ -8,7 +8,9 @@
 
 ### Ajouter une action
 
---- task ---
+\--- task ---
+
+Clique sur le bouton bleu **+ Add action**.
 
 Nomme **la première** action.
 
@@ -16,23 +18,23 @@ Nous utilisons le nom `Disco` comme exemple.
 
 ![Capture d'écran montrant le nom d'une action](images/action.png)
 
---- /task ---
+\--- /task ---
 
 ### Ajouter des échantillons de données
 
 Il est important que tu tiennes toujours le micro:bit de la même manière.
 
---- task ---
+\--- task ---
 
 Tiens ton micro:bit et ta batterie ensemble dans ta main.
 
 **Souviens-toi** de la façon dont tu le tiens. Assure-toi de le tenir de la même façon plus tard dans ce projet.
 
---- /task ---
+\--- /task ---
 
 Chaque action peut être de 1 seconde.
 
---- task ---
+\--- task ---
 
 Appuie sur le bouton B, attends le compte à rebours, puis fais ta première action de 1 seconde.
 
@@ -40,22 +42,23 @@ Cet exemple montre une action `Disco`, mais tu peux faire ce que tu veux !
 
 <video width="360" height="640" controls>
   <source src="images/disco.mp4" type="video/mp4" alt="A video of young person recording samples of a dance move">
+  
 Ton navigateur ne prend pas en charge la balise vidéo.
 </video>
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Ajoute plus d'échantillons de ta première action, jusqu'à ce que tu aies au moins **10 échantillons**.
 
 ![Capture d'écran montrant 10 échantillons d'actions](images/disco10.png)
 
---- /task ---
+\--- /task ---
 
 ### Ajouter une deuxième action
 
---- task ---
+\--- task ---
 
 Clique sur le bouton bleu **+ Add action**.
 
@@ -63,9 +66,9 @@ Nomme la **deuxième** action.
 
 Nous utilisons le nom `Floss` comme exemple.
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Ajoute des échantillons de ta deuxième action, jusqu'à ce que tu aies au moins **10 échantillons**.
 
@@ -73,7 +76,8 @@ Cet exemple montre une action `Floss`, mais tu peux faire ce que tu veux !
 
 <video width="360" height="640" controls>
   <source src="images/floss.mp4" type="video/mp4" alt="A video of young person recording samples of a dance move">
+  
 Ton navigateur ne prend pas en charge la balise vidéo.
 </video>
 
---- /task ---
+\--- /task ---

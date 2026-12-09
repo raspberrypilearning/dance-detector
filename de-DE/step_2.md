@@ -10,31 +10,30 @@
 
 Du wirst eine Online-Plattform für maschinelles Lernen nutzen.
 
---- task ---
+\--- task ---
 
 Öffne [https://createai.microbit.org](https://createai.microbit.org/){:target="_blank"}.
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Klicke auf **Get started** (Erste Schritte)
 
---- /task ---
+\--- /task ---
 
 Du wirst deinen micro:bit benutzen, um deine Bewegungen zu erfassen und die Daten an die Online-Plattform für maschinelles Lernen zu senden.
 
---- task ---
+\--- task ---
 
 Klicke auf **New session** (Neue Sitzung) und folge den Anweisungen, um deinen micro:bit zu verbinden.
 
---- /task ---
+\--- /task ---
 
---- collapse ---
----
-title: Ich habe kein Akku-Pack
----
+## --- collapse ---
+
+## title: Ich habe kein Akku-Pack
 
 Du kannst dein micro:bit über USB angeschlossen lassen, das Kabel muss jedoch lang genug sein, damit du dich frei damit bewegen kannst.
 
---- /collapse ---
+\--- /collapse ---
