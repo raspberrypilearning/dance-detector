@@ -14,26 +14,27 @@
 
 [https://createai.microbit.org](https://createai.microbit.org/){:target="_blank"} adresini açın.
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 **Başla** seçeneğine tıklayın.
 
-\--- /task ---
+--- /task ---
 
 Micro:bit cihazınızı kullanarak hareketlerinizi algılayacak ve verileri çevrimiçi makine öğrenimi platformuna göndereceksiniz.
 
-\--- task ---
+--- task ---
 
 **Yeni oturum** seçeneğine tıklayın ve micro:bit'inizi bağlamak için talimatları izleyin.
 
-\--- /task ---
+--- /task ---
 
-## --- collapse ---
-
-## başlık: Pil paketim yok
+--- collapse ---
+---
+title: Pil paketim yok
+---
 
 Micro:bit'inizi USB kullanarak bağlı tutabilirsiniz, ancak kablonun hareket özgürlüğünüzü kısıtlamayacak kadar uzun olması gerekir.
 
-\--- /collapse ---
+--- /collapse ---

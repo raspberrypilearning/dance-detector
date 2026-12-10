@@ -8,7 +8,7 @@
 
 ### Bir eylem ekleyin
 
-\--- task ---
+--- task ---
 
 Mavi **+ Eylem ekle** düğmesine tıklayın.
 
@@ -18,23 +18,23 @@ Mavi **+ Eylem ekle** düğmesine tıklayın.
 
 ![Bir işlemin adını gösteren ekran görüntüsü](images/action.png)
 
-\--- /task ---
+--- /task ---
 
 ### Veri örnekleri ekleyin
 
 Micro:bit'i her zaman aynı şekilde tutmanız önemlidir.
 
-\--- task ---
+--- task ---
 
 Micro:bit'inizi ve pil paketini birlikte elinizde tutun.
 
 Nasıl tuttuğunuzu **unutmayın**. Projenin ilerleyen aşamalarında da bu şekilde tuttuğunuzdan emin olun.
 
-\--- /task ---
+--- /task ---
 
 Her işlem 1 saniye sürebilir.
 
-\--- task ---
+--- task ---
 
 B düğmesine basın, geri sayımı bekleyin, ardından ilk 1 saniyelik işleminizi gerçekleştirin.
 
@@ -46,19 +46,19 @@ Bu örnekte `Disko` eylemi gösteriliyor, ancak siz dilediğiniz eylemi gerçekl
 Your browser does not support the video tag.
 </video>
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 İlk eyleminizin daha fazla örneğini ekleyin, en az **10 örnek** olana kadar devam edin.
 
 ![Bir eylemin 10 örneğini gösteren ekran görüntüsü](images/disco10.png)
 
-\--- /task ---
+--- /task ---
 
 ### İkinci bir eylem ekleyin
 
-\--- task ---
+--- task ---
 
 Mavi **+ Eylem ekle** düğmesine tıklayın.
 
@@ -66,9 +66,9 @@ Mavi **+ Eylem ekle** düğmesine tıklayın.
 
 Örneğimizde `Diş ipi` adı kullanılmıştır.
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 İkinci eyleminizin örneklerini, en az **10 örnek** olana kadar ekleyin.
 

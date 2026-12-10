@@ -6,25 +6,25 @@
   </div>
 </html>
 
-\--- task ---
+--- task ---
 
 Mavi **Modeli Eğit** düğmesine tıklayın.
 
 !['Modeli eğit' düğmesi.](images/train-model-button.png)
 
-\--- /task ---
+--- /task ---
 
 ### Önizleme ve test
 
 Modelinizin dans hareketlerinizi tanıyıp tanımadığını görün!
 
-\--- task ---
+--- task ---
 
 Eylemlerinizden birini gerçekleştirin ve modelinizin bu eylem için ne (**tahmin ettiğini**) görün.
 
 Eylemleriniz için güven (**kesinlik**) puanlarını göreceksiniz.
 
-\--- /task ---
+--- /task ---
 
 <video width="640" height="360" controls>
   <source src="images/discotest.mp4" type="video/mp4" alt="A screen recording showing the estimated action during testing with an overlay of a boy performing the dance move">
