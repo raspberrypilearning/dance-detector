@@ -10,11 +10,11 @@
 
 Çevrimiçi bir makine öğrenimi platformu kullanacaksınız.
 
-\--- task ---
+--- task ---
 
 [https://createai.microbit.org](https://createai.microbit.org/){:target="_blank"} adresini açın.
 
---- /task ---
+--- task ---
 
 --- task ---
 
