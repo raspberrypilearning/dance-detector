@@ -8,7 +8,7 @@
 
 ### Adicionar uma ação
 
---- task ---
+\--- task ---
 
 Clique no botão azul **+ Adicionar ação**.
 
@@ -18,23 +18,23 @@ Nosso exemplo usa o nome `Disco`.
 
 ![Captura de tela mostrando o nome de uma ação](images/action.png)
 
---- /task ---
+\--- /task ---
 
 ### Adicionar amostras de dados
 
 É importante que você sempre segure o micro:bit da mesma maneira.
 
---- task ---
+\--- task ---
 
 Segure o micro:bit e o pacote de bateria juntos na sua mão.
 
 **Lembre-se** de como você o segurou. Certifique-se de segurá-lo assim mais adiante neste projeto.
 
---- /task ---
+\--- /task ---
 
 Cada ação pode ter 1 segundo de duração.
 
---- task ---
+\--- task ---
 
 Pressione o botão B, aguarde a contagem regressiva e depois faça sua primeira ação de 1 segundo.
 
@@ -42,22 +42,23 @@ Este exemplo mostra uma ação `Disco`, mas você pode fazer qualquer ação que
 
 <video width="360" height="640" controls>
   <source src="images/disco.mp4" type="video/mp4" alt="A video of young person recording samples of a dance move">
+  
 Your browser does not support the video tag.
 </video>
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Adicione mais amostras de sua primeira ação, até você ter pelo menos **10 amostras**.
 
 ![Captura de tela mostrando 10 amostras de uma ação](images/disco10.png)
 
---- /task ---
+\--- /task ---
 
 ### Adicionar uma segunda ação
 
---- task ---
+\--- task ---
 
 Clique no botão azul **+ Adicionar ação**.
 
@@ -65,9 +66,9 @@ Nomeie a **segunda** ação.
 
 Nosso exemplo usa o nome `Floss`.
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Adicione mais amostras de sua segunda ação, até você ter pelo menos **10 amostras**.
 
@@ -75,7 +76,8 @@ Este exemplo mostra uma ação `Floss`, mas você pode fazer qualquer ação que
 
 <video width="360" height="640" controls>
   <source src="images/floss.mp4" type="video/mp4" alt="A video of young person recording samples of a dance move">
+  
 Your browser does not support the video tag.
 </video>
 
---- /task ---
+\--- /task ---

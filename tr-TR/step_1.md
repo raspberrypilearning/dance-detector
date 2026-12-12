@@ -4,13 +4,13 @@
 
 Bir dans hareketini mükemmelleştirmenize yardımcı olması için bir bilgisayarı eğitin!
 
---- collapse ---
----
-title: YouTube hesabınız yok mu? Videoları indirin!
----
+## --- collapse ---
+
+## başlık: YouTube hesabınız yok mu? Videoları indirin!
+
 [Bu proje için tüm videoları](https://rpf.io/p/en/dance-detector-go){:target="_blank"} indirebilirsiniz.
 
---- /collapse ---
+\--- /collapse ---
 
 Gerekenler:
 

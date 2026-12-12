@@ -8,7 +8,9 @@
 
 ### Adiciona uma ação
 
---- task ---
+\--- task ---
+
+Adiciona exemplos da tua segunda ação, até teres pelo menos **10 exemplos**.
 
 Nomeia a **primeira** ação.
 
@@ -16,23 +18,23 @@ O nosso exemplo usa o nome `Disco`.
 
 ![Captura de tela que mostra o nome de uma ação](images/action.png)
 
---- /task ---
+\--- /task ---
 
 ### Adiciona dados de exemplo
 
 É importante que segures o micro:bit sempre da mesma maneira.
 
---- task ---
+\--- task ---
 
 Segura o teu micro:bit e pacote de bateria juntos na tua mão.
 
 **Lembra-te** como seguras. Certifica-te que o seguras assim mais tarde neste projeto.
 
---- /task ---
+\--- /task ---
 
 Cada ação pode ter um 1 segundo de duração.
 
---- task ---
+\--- task ---
 
 Pressiona o botão B, espera pela contagem, e depois faz a tua primeira ação de 1-segundo.
 
@@ -40,32 +42,33 @@ Este exemplo mostra uma ação `Disco`, mas podes fazer outra ação que tu quis
 
 <video width="360" height="640" controls>
   <source src="images/disco.mp4" type="video/mp4" alt="A video of young person recording samples of a dance move">
+  
 O teu navegador não suporta a tag do vídeo.
 </video>
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Adiciona mais exemplos da tua primeira ação, até teres pelo menos **10 exemplos**.
 
 ![Captura de ecrã que mostra 10 exemplos de uma ação](images/disco10.png)
 
---- /task ---
+\--- /task ---
 
 ### Adiciona uma segunda ação
 
---- task ---
+\--- task ---
 
-Clica no botão azul **+ Adicionar ação**.
+Adiciona exemplos da tua segunda ação, até teres pelo menos **10 exemplos**.
 
 Renomeia a **segunda** ação.
 
 O nosso exemplo usa o nome `Floss`.
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Adiciona exemplos da tua segunda ação, até teres pelo menos **10 exemplos**.
 
@@ -73,7 +76,8 @@ Este exemplo mostra a ação `Floss`, mas podes fazer outra ação que tu quiser
 
 <video width="360" height="640" controls>
   <source src="images/floss.mp4" type="video/mp4" alt="A video of young person recording samples of a dance move">
+  
 O teu navegador não suporta a tag do vídeo.
 </video>
 
---- /task ---
+\--- /task ---
