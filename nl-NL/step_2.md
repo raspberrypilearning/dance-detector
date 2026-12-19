@@ -10,31 +10,30 @@
 
 Je gaat een online machine learning platform gebruiken.
 
---- task ---
+\--- task ---
 
 Open [https://createai.microbit.org](https://createai.microbit.org/){:target="_blank"}.
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Klik op **Get started**
 
---- /task ---
+\--- /task ---
 
 Je gaat je micro:bit gebruiken om je bewegingen te registreren en de data naar het online machine learning platform te sturen.
 
---- task ---
+\--- task ---
 
 Klik op **New session** en volg de instructies om verbinding te maken met je micro:bit.
 
---- /task ---
+\--- /task ---
 
---- collapse ---
----
-title: Ik heb geen batterijpakket
----
+## --- collapse ---
+
+## title: Ik heb geen batterijpakket
 
 Je kunt je micro:bit aangesloten houden via een USB kabel, maar de kabel moet lang genoeg zijn zodat je er vrij mee kunt bewegen.
 
---- /collapse ---
+\--- /collapse ---

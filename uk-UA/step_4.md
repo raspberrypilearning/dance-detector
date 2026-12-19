@@ -6,27 +6,28 @@
   </div>
 </html>
 
---- task ---
+\--- task ---
 
 Натисни синю кнопку **Train model** («Навчити модель»).
 
 ![Кнопка «Навчити модель».](images/train-model-button.png)
 
---- /task ---
+\--- /task ---
 
 ### Попередній перегляд і тестування
 
 Перевір, чи може твоя модель розпізнавати танцювальні рухи!
 
---- task ---
+\--- task ---
 
 Виконай один зі своїх рухів і подивись, що передбачила твоя модель (**estimates**).
 
 Ти побачиш рівень впевненості (**certainty**) для своїх рухів.
 
---- /task ---
+\--- /task ---
 
 <video width="640" height="360" controls>
   <source src="images/discotest.mp4" type="video/mp4" alt="A screen recording showing the estimated action during testing with an overlay of a boy performing the dance move">
+  
 Твій браузер не підтримує тег video.
 </video>

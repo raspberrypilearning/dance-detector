@@ -6,27 +6,28 @@
   </div>
 </html>
 
---- task ---
+\--- task ---
 
 Nhấp vào nút **Đào tạo mô hình** màu xanh lam.
 
 ![Nút 'Đào tạo mô hình'.](images/train-model-button.png)
 
---- /task ---
+\--- /task ---
 
 ### Xem trước và thử nghiệm
 
 Hãy xem mô hình của bạn có thể nhận ra bước nhảy của bạn không!
 
---- task ---
+\--- task ---
 
 Thực hiện một trong các hành động của bạn và xem mô hình của bạn dự đoán (**ước lượng**) hành động đó như thế nào.
 
 Bạn sẽ thấy điểm tin cậy (**chắc chắn**) cho hành động của mình.
 
---- /task ---
+\--- /task ---
 
 <video width="640" height="360" controls>
   <source src="images/discotest.mp4" type="video/mp4" alt="A screen recording showing the estimated action during testing with an overlay of a boy performing the dance move">
+  
 Trình duyệt của bạn không hỗ trợ thẻ video.
 </video>
