@@ -6,27 +6,28 @@
   </div>
 </html>
 
---- task ---
+\--- task ---
 
 Κάνε κλικ στο μπλε κουμπί **Train model**.
 
 ![Το κουμπί 'Train model'.](images/train-model-button.png)
 
---- /task ---
+\--- /task ---
 
 ### Προεπισκόπηση και δοκιμή
 
 Δες αν το μοντέλο σου μπορεί να αναγνωρίσει τις χορευτικές σου κινήσεις!
 
---- task ---
+\--- task ---
 
 Εκτέλεσε μία από τις ενέργειές σου και δες τι προβλέπει (**εκτιμά**) το μοντέλο σου για την ενέργεια.
 
 Θα δείς βαθμολογίες εμπιστοσύνης (**βεβαιότητας**) για τις ενέργειές σου.
 
---- /task ---
+\--- /task ---
 
 <video width="640" height="360" controls>
-  <source src="images/discotest.mp4" type="video/mp4" alt="Καταγραφή οθόνης που δείχνει την εκτιμώμενη δράση κατά τη διάρκεια δοκιμής, με επικάλυψη ενός αγοριού που εκτελεί την χορευτική κίνηση.">
+  <source src="images/discotest.mp4" type="video/mp4" alt="A screen recording showing the estimated action during testing with an overlay of a boy performing the dance move">
+  
 Your browser does not support the video tag.
 </video>

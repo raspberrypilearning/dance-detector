@@ -10,31 +10,30 @@
 
 Bạn sẽ sử dụng nền tảng máy học trực tuyến.
 
---- task ---
+\--- task ---
 
 Mở [https://createai.microbit.org](https://createai.microbit.org/){:target="_blank"}.
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Nhấp vào **Bắt đầu**
 
---- /task ---
+\--- /task ---
 
 Bạn sẽ sử dụng micro:bit để cảm nhận chuyển động của mình và gửi dữ liệu đến nền tảng máy học trực tuyến.
 
---- task ---
+\--- task ---
 
 Nhấp vào **Phiên làm việc mới** và làm theo hướng dẫn để kết nối micro:bit của bạn.
 
---- /task ---
+\--- /task ---
 
---- collapse ---
----
-title: Tôi không có bộ pin
----
+## --- collapse ---
+
+## tiêu đề: Tôi không có bộ pin
 
 Bạn có thể giữ micro:bit của mình được kết nối bằng USB, nhưng cáp phải đủ dài để bạn có thể di chuyển thoải mái.
 
---- /collapse ---
+\--- /collapse ---

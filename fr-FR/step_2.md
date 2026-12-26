@@ -10,31 +10,30 @@
 
 Tu utiliseras une plateforme d'apprentissage automatique en ligne.
 
---- task ---
+\--- task ---
 
 Ouvre [https://createai.microbit.org](https://createai.microbit.org/){:target="_blank"}.
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Clique sur **Get started**
 
---- /task ---
+\--- /task ---
 
 Tu utiliseras ton micro:bit pour capter tes mouvements et envoyer les données à la plateforme d'apprentissage automatique en ligne.
 
---- task ---
+\--- task ---
 
 Clique sur **New session** et suis les instructions pour connecter ton micro:bit.
 
---- /task ---
+\--- /task ---
 
---- collapse ---
----
-title: Je n'ai pas de batterie
----
+## --- collapse ---
+
+## title: Je n'ai pas de batterie
 
 Tu peux garder ton micro:bit connecté en USB, mais le câble doit être assez long pour te permettre de te déplacer librement.
 
---- /collapse ---
+\--- /collapse ---
