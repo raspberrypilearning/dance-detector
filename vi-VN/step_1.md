@@ -4,14 +4,13 @@
 
 Đào tạo máy tính để giúp bạn hoàn thiện động tác nhảy!
 
---- collapse ---
----
-title: Không có YouTube? Tải video xuống!
----
+## --- collapse ---
 
-Bạn có thể [tải xuống tất cả video cho dự án này](https://rpf.io/p/vi-VN/dance-detector-go){:target="_blank"}.
+## tiêu đề: Không có YouTube? Tải video xuống!
 
---- /collapse ---
+Bạn có thể [tải xuống tất cả video cho dự án này](https://rpf.io/p/en/dance-detector-go){:target="_blank"}.
+
+\--- /collapse ---
 
 Bạn sẽ cần:
 

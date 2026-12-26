@@ -4,13 +4,13 @@
 
 Treine um computador para ajudá-lo a aperfeiçoar um movimento de dança!
 
---- collapse ---
----
-title: Sem YouTube? Baixe os vídeos!
----
-Você pode [baixar todos os vídeos deste projeto](https://rpf.io/p/pt-BR/dance-detector-go){:target="_blank"}.
+## --- collapse ---
 
---- /collapse ---
+## Título: Sem YouTube? Baixe os vídeos!
+
+Você pode [baixar todos os vídeos deste projeto](https://rpf.io/p/en/dance-detector-go){:target="_blank"}.
+
+\--- /collapse ---
 
 Você vai precisar:
 
