@@ -6,27 +6,28 @@
   </div>
 </html>
 
---- task ---
+\--- task ---
 
 Klik op de blauwe knop **Train model**.
 
 ![De 'Train Model' knop.](images/train-model-button.png)
 
---- /task ---
+\--- /task ---
 
 ### Preview en test
 
 Kijk of jouw model jouw dansbewegingen herkent!
 
---- task ---
+\--- task ---
 
 Voer een van je acties uit en kijk wat jouw model voorspelt dat de actie is (**estimated action**).
 
 Je ziet de betrouwbaarheidsscores (**certainty**) voor je acties.
 
---- /task ---
+\--- /task ---
 
 <video width="640" height="360" controls>
-  <source src="images/discotest.mp4" type="video/mp4" alt="A screen recording showing the estimated action during testing with an overlay of a boy performing the dance move"> 
+  <source src="images/discotest.mp4" type="video/mp4" alt="A screen recording showing the estimated action during testing with an overlay of a boy performing the dance move">
+   
 Je browser ondersteunt de video tag niet.
 </video>

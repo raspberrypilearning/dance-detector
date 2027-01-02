@@ -6,27 +6,28 @@
   </div>
 </html>
 
---- task ---
+\--- task ---
 
 Fai clic sul pulsante blu **Addestra modello**.
 
 ![Il pulsante 'Addestra modello'.](images/train-model-button.png)
 
---- /task ---
+\--- /task ---
 
 ### Anteprima e test
 
 Scopri se il tuo modello riesce a riconoscere i tuoi passi di danza!
 
---- task ---
+\--- task ---
 
 Esegui una delle tue azioni e scopri quale azione il tuo modello prevede (**stima**) che tu stia facendo.
 
 Potrai visualizzare i punteggi di sicurezza (**certezza**) associati alle tue azioni.
 
---- /task ---
+\--- /task ---
 
 <video width="640" height="360" controls>
   <source src="images/discotest.mp4" type="video/mp4" alt="A screen recording showing the estimated action during testing with an overlay of a boy performing the dance move">
+  
 Il tuo browser non supporta tag video.
 </video>

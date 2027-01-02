@@ -6,27 +6,28 @@
   </div>
 </html>
 
---- task ---
+\--- task ---
 
 Clique sur le bouton bleu **Train model**.
 
 ![Le bouton "Train model".](images/train-model-button.png)
 
---- /task ---
+\--- /task ---
 
 ### Prévisualiser et tester
 
 Vois si ton modèle peut reconnaître tes mouvements de danse !
 
---- task ---
+\--- task ---
 
 Effectue l'une de tes actions et vois ce que ton modèle prédit (**estimation**) de l'action.
 
 Tu verras des scores de confiance (**certitude**) pour tes actions.
 
---- /task ---
+\--- /task ---
 
 <video width="640" height="360" controls>
   <source src="images/discotest.mp4" type="video/mp4" alt="A screen recording showing the estimated action during testing with an overlay of a boy performing the dance move">
+  
 Ton navigateur ne prend pas en charge la balise vidéo.
 </video>

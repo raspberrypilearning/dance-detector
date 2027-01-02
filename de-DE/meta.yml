@@ -1,4 +1,3 @@
----
 title: Tanz-Detektor
 hero_image: images/banner.png
 description: Trainiere einen Computer, um dir zu helfen, einen Tanzschritt zu perfektionieren!
@@ -7,13 +6,15 @@ listed: true
 copyedit: true
 last_tested: "2024-07-02"
 steps:
-  - title: Das wirst du machen
-  - title: Projekt einrichten
+  - 
+    title: Das wirst du machen
+  - 
+    title: Projekt einrichten
     completion:
-    - engaged
-  - title: Füge Beispiele hinzu
-  - title: Modell trainieren
+      - engaged
+  - 
+    title: Füge Beispiele hinzu
+  - 
+    title: Modell trainieren
     completion:
-    - internal
-    completion:
-    - external
+      - external

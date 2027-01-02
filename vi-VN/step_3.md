@@ -8,7 +8,7 @@
 
 ### Thêm một hành động
 
---- task ---
+\--- task ---
 
 Nhấp vào nút **+ Thêm hành động** màu xanh lam.
 
@@ -18,23 +18,23 @@ Ví dụ của chúng tôi sử dụng tên `Disco`.
 
 ![Ảnh chụp màn hình hiển thị tên của một hành động](images/action.png)
 
---- /task ---
+\--- /task ---
 
 ### Thêm dữ liệu mẫu
 
 Điều quan trọng là bạn phải luôn cầm micro:bit theo cùng một cách.
 
---- task ---
+\--- task ---
 
 Giữ micro:bit và bộ pin cùng nhau trong tay.
 
 **Hãy nhớ** cách bạn cầm nó. Hãy đảm bảo bạn giữ nó như vậy ở phần sau của dự án này.
 
---- /task ---
+\--- /task ---
 
 Mỗi hành động có thể kéo dài 1 giây.
 
---- task ---
+\--- task ---
 
 Nhấn nút B, đợi đếm ngược, sau đó thực hiện hành động trong 1 giây đầu tiên  của bạn.
 
@@ -42,22 +42,23 @@ Ví dụ này cho thấy hành động `Disco`, nhưng bạn có thể thực hi
 
 <video width="360" height="640" controls>
   <source src="images/disco.mp4" type="video/mp4" alt="A video of young person recording samples of a dance move">
+  
 Trình duyệt của bạn không hỗ trợ thẻ video.
 </video>
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Thêm nhiều mẫu hơn cho hành động đầu tiên của bạn cho đến khi bạn có ít nhất **10 mẫu**.
 
 ![Ảnh chụp màn hình hiển thị 10 mẫu của một hành động](images/disco10.png)
 
---- /task ---
+\--- /task ---
 
 ### Thêm hành động thứ hai
 
---- task ---
+\--- task ---
 
 Nhấp vào nút **+ Thêm hành động** màu xanh lam.
 
@@ -65,9 +66,9 @@ Nhấp vào nút **+ Thêm hành động** màu xanh lam.
 
 Ví dụ của chúng tôi sử dụng tên `Floss`.
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Thêm các mẫu của hành động thứ hai cho đến khi bạn có ít nhất **10 mẫu**.
 
@@ -79,4 +80,4 @@ Ví dụ này cho thấy hành động `Floss`, nhưng bạn có thể thực hi
 Trình duyệt của bạn không hỗ trợ thẻ video.
 </video>
 
---- /task ---
+\--- /task ---

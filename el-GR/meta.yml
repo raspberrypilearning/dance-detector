@@ -6,13 +6,15 @@ listed: true
 copyedit: true
 last_tested: "2024-07-02"
 steps:
-  - title: Τι θα φτιάξεις
-  - title: Ρύθμισε το έργο σου
+  - 
+    title: Τι θα φτιάξεις
+  - 
+    title: Ρύθμισε το έργο σου
     completion:
-    - engaged
-  - title: Πρόσθεσε δείγματα
-  - title: Εκπαίδευσε το μοντέλο
+      - engaged
+  - 
+    title: Πρόσθεσε δείγματα
+  - 
+    title: Εκπαίδευσε το μοντέλο
     completion:
-    - internal
-    completion: 
-    - external
+      - external

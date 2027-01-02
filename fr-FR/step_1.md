@@ -4,14 +4,13 @@
 
 Entraîne un ordinateur pour t'aider à perfectionner un mouvement de danse !
 
---- collapse ---
----
-title: Pas de YouTube ? Télécharge les vidéos !
----
+## --- collapse ---
 
-Tu peux [télécharger l'ensemble des vidéos de ce projet](https://rpf.io/p/fr-FR/dance-detector-go){:target="_blank"}.
+## title: Pas de YouTube ? Télécharge les vidéos !
 
---- /collapse ---
+Tu peux [télécharger l'ensemble des vidéos de ce projet](https://rpf.io/p/en/dance-detector-go){:target="_blank"}.
+
+\--- /collapse ---
 
 Tu auras besoin :
 

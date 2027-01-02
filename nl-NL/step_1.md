@@ -4,14 +4,13 @@
 
 Leer een computer om jou te helpen een dansbeweging te perfectioneren!
 
---- collapse ---
----
-title: Geen YouTube? Download de video's!
----
+## --- collapse ---
 
-Je kunt [alle video's voor dit project downloaden](https://rpf.io/p/nl-NL/dance-detector-go){:target="_blank"}.
+## title: Geen YouTube? Download de video's!
 
---- /collapse ---
+Je kunt [alle video's voor dit project downloaden](https://rpf.io/p/en/dance-detector-go){:target="_blank"}.
+
+\--- /collapse ---
 
 Je hebt nodig:
 

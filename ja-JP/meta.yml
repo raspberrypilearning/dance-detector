@@ -1,0 +1,20 @@
+title: ダンス検出器
+hero_image: images/banner.png
+description: コンピューターを訓練して、ダンスの動きを完璧にマスターしよう！
+version: 4
+listed: true
+copyedit: true
+last_tested: "2024-07-02"
+steps:
+  - 
+    title: はじめに
+  - 
+    title: プロジェクトの設定
+    completion:
+      - engaged
+  - 
+    title: サンプルを追加
+  - 
+    title: モデルをトレーニングする
+    completion:
+      - internal

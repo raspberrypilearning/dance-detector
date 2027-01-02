@@ -4,14 +4,13 @@
 
 Addestra un computer per aiutarti a perfezionare un passo di danza!
 
---- collapse ---
----
-title: Non riesci ad accedere a YouTube? Scarica i video!
----
+## --- collapse ---
+
+## title: Non riesci ad accedere a YouTube? Scarica i video!
 
 Puoi [scaricare tutti i video per questo progetto](https://rpf.io/p/it/dance-detector-go){:target="_blank"}.
 
---- /collapse ---
+\--- /collapse ---
 
 Ti serviranno:
 
